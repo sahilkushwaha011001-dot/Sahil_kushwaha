@@ -1,0 +1,8 @@
+{
+  "appId": "com.apexlane.racer",
+  "appName": "Apex Lane",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#12151B"
+  }
+}
