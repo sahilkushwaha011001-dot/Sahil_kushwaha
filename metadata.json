@@ -1,0 +1,6 @@
+{
+  "name": "Apex Lane",
+  "description": "High-speed top-down arcade highway racer with responsive keyboard and touch steering, distinct traffic archetypes, nitro boost, and escalating speed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
